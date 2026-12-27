@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-agent-trace-diff-e8e3"
+version = "0.1.0"
+description = "Zero-dependency CLI and stdio MCP server for diffing AI agent JSONL transcripts and MCP stdio logs to pinpoint tool-call regressions, retry loops, and latency spikes."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "mcp-agent-trace-diff-e8e3 Contributors" }
+]
+keywords = ["mcp", "ai-agent", "trace", "diff", "observability", "cli", "json-rpc"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.scripts]
+mcp-agent-trace-diff = "server:main"
+agent-trace-diff = "server:main"
+
+[tool.setuptools]
+py-modules = ["server"]
